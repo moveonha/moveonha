@@ -157,13 +157,13 @@ algorithmic trading, and AI-powered automation.
   <br/><br/>
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=moveonha&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;hide_title=true"
+    src="https://github-stats-extended.vercel.app/api?username=moveonha&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;hide_title=true"
     width="48%"
     alt="GitHub Statistics"
   />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=moveonha&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=moveonha&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true"
     width="48%"
     alt="Most Used Languages"
   />
