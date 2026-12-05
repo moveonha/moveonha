@@ -146,9 +146,19 @@ algorithmic trading, and AI-powered automation.
 
 <div align="center">
 
+  <!-- 1) 깃허브 잔디 -->
+  <img
+    src="https://ghchart.rshah.org/58A6FF/moveonha"
+    alt="GitHub Contribution Chart"
+    width="98%"
+  />
+
+  <br/><br/>
+
+  <!-- 2) 활동 그래프 -->
   <a href="https://github.com/moveonha">
     <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=moveonha&amp;bg_color=0D1117&amp;color=8B949E&amp;line=58A6FF&amp;point=FFFFFF&amp;title_color=58A6FF&amp;hide_border=true&amp;radius=8&amp;area=true"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=moveonha&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&title_color=58A6FF&hide_border=true&radius=8&area=true"
       alt="GitHub Contribution Activity"
       width="98%"
     />
@@ -156,15 +166,16 @@ algorithmic trading, and AI-powered automation.
 
   <br/><br/>
 
+  <!-- 3) 통계 카드 2개 -->
   <img
-    src="https://github-stats-extended.vercel.app/api?username=moveonha&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;hide_title=true"
-    width="48%"
+    src="https://github-stats-extended.vercel.app/api?username=moveonha&show_icons=true&theme=github_dark&hide_border=true&hide_title=true"
+    width="49%"
     alt="GitHub Statistics"
   />
 
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=moveonha&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true"
-    width="48%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=moveonha&layout=compact&theme=github_dark&hide_border=true"
+    width="49%"
     alt="Most Used Languages"
   />
 
