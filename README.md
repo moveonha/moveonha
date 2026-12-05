@@ -146,15 +146,15 @@ algorithmic trading, and AI-powered automation.
 
 <div align="center">
 
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+  <a href="https://github.com/moveonha">
     <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=moveonha&amp;bg_color=0D1117&amp;color=8B949E&amp;line=58A6FF&amp;point=FFFFFF&amp;title_color=58A6FF&amp;hide_border=true&amp;radius=8&amp;area=true"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=moveonha&amp;bg_color=0D1117&amp;color=8B949E&amp;line=58A6FF&amp;point=FFFFFF&amp;title_color=58A6FF&amp;hide_border=true&amp;radius=8&amp;area=true"
       alt="GitHub Contribution Activity"
-      width="95%"
+      width="98%"
     />
   </a>
 
-  <br/>
+  <br/><br/>
 
   <img
     src="https://github-readme-stats.vercel.app/api?username=moveonha&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;hide_title=true"
@@ -164,7 +164,7 @@ algorithmic trading, and AI-powered automation.
 
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=moveonha&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true"
-    width="40%"
+    width="48%"
     alt="Most Used Languages"
   />
 
