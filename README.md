@@ -155,17 +155,6 @@ algorithmic trading, and AI-powered automation.
 
   <br/><br/>
 
-  <!-- Activity Graph -->
-  <a href="https://github.com/moveonha">
-    <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=moveonha&bg_color=0D1117&color=8B949E&line=7AA2F7&point=C9D1D9&title_color=7AA2F7&hide_border=true&radius=8&area=true"
-      alt="GitHub Contribution Activity"
-      width="98%"
-    />
-  </a>
-
-  <br/><br/>
-
   <!-- Stats -->
   <img
     src="https://github-stats-extended.vercel.app/api?username=moveonha&show_icons=true&theme=github_dark&hide_border=true&hide_title=true"
