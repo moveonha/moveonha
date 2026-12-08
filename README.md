@@ -146,12 +146,6 @@ algorithmic trading, and AI-powered automation.
 
 <div align="center">
 
-  <!-- Contribution Calendar -->
-  <img
-    src="https://ghchart.rshah.org/7D8590/moveonha"
-    alt="GitHub Contribution Calendar"
-    width="98%"
-  />
 
   <br/><br/>
 
